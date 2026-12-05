@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "A live multiplayer quiz game for local networks: players answer on their phones and every question builds a spaceship."
 license = "MIT"
+repository = "https://github.com/hdome/quizblitz"
 readme = "README.md"
 keywords = ["quiz", "game", "multiplayer", "websocket", "axum"]
 categories = ["games"]
