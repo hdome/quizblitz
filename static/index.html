@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04060d">
+  <title>QuizBlitz</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="bg"></div>
+  <canvas id="stars" class="hidden"></canvas>
+  <div id="conn" class="conn-lost hidden">Reconnecting…</div>
+  <div class="player">
+    <div class="player-top hidden" id="top">
+      <span class="name" id="me"></span>
+      <span class="score" id="my-score"></span>
+    </div>
+    <main id="app"></main>
+  </div>
+  <script src="/static/common.js"></script>
+  <script src="/static/ship.js"></script>
+  <script src="/static/player.js"></script>
+</body>
+</html>

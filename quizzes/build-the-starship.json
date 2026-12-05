@@ -1,0 +1,81 @@
+{
+  "title": "Build the Starship",
+  "description": "Ten engineering problems stand between your crew and the stars. Solve them to build the ship.",
+  "questions": [
+    {
+      "type": "choice",
+      "part": "Keel Frame",
+      "text": "The keel frame must be light and strong. Which metal is used most widely in spacecraft structures?",
+      "options": ["Lead", "Aluminium", "Copper", "Gold"],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "part": "Hull Plating",
+      "text": "In the vacuum of space, the hull's main job is to hold air pressure in, not to keep pressure out.",
+      "answer": true,
+      "time": 15
+    },
+    {
+      "type": "choice",
+      "part": "Cockpit",
+      "text": "Without an atmosphere to filter it, which part of sunlight is most dangerous to the pilots through the cockpit glass?",
+      "options": ["Radio waves", "Ultraviolet light", "Visible light", "Microwaves"],
+      "answer": 1
+    },
+    {
+      "type": "text",
+      "part": "Nose Cone",
+      "text": "The nose cone is shaped to reduce the force that slows a ship moving through air. What is that force called?",
+      "accept": ["drag", "air resistance", "aerodynamic drag"],
+      "time": 25
+    },
+    {
+      "type": "multi",
+      "part": "Dorsal Fin",
+      "text": "Navigation check! Which of these are planets in our solar system?",
+      "options": ["Mars", "Pluto", "Neptune", "The Moon"],
+      "answers": [0, 2]
+    },
+    {
+      "type": "order",
+      "part": "Wings",
+      "text": "Plot the flight path: put these planets in order from the Sun, nearest first.",
+      "items": ["Mercury", "Venus", "Earth", "Mars"],
+      "time": 30
+    },
+    {
+      "type": "choice",
+      "part": "Main Engine",
+      "text": "Which law explains how the main engine pushes the ship forward?",
+      "options": [
+        "Every action has an equal and opposite reaction",
+        "Objects at rest stay at rest",
+        "Energy cannot be created or destroyed",
+        "Gravity weakens with distance"
+      ],
+      "answer": 0,
+      "points": 2000
+    },
+    {
+      "type": "text",
+      "part": "Booster Pods",
+      "text": "The boosters burn liquid hydrogen. Which gas do they need to burn it with?",
+      "accept": ["oxygen", "liquid oxygen", "lox", "o2"]
+    },
+    {
+      "type": "truefalse",
+      "part": "Sensor Array",
+      "text": "Sunlight reaching the sensor array left the Sun about 8 minutes ago.",
+      "answer": true,
+      "time": 15
+    },
+    {
+      "type": "order",
+      "part": "Shield Generator",
+      "text": "Calibrate the shields: order these by size, smallest first.",
+      "items": ["The Moon", "Earth", "Jupiter", "The Sun"],
+      "time": 30
+    }
+  ]
+}

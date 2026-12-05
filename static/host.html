@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizBlitz · Mission Control</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="bg"></div>
+  <canvas id="stars" class="hidden"></canvas>
+  <div id="conn" class="conn-lost hidden">Connection to server lost, reconnecting…</div>
+  <div class="host">
+    <div class="topbar">
+      <div class="logo">QUIZ<b>BLITZ</b></div>
+      <div class="mission hud" id="mission"></div>
+      <div id="top-right" class="row"></div>
+    </div>
+    <main id="app"></main>
+  </div>
+  <script src="/static/common.js"></script>
+  <script src="/static/ship.js"></script>
+  <script src="/static/host.js"></script>
+</body>
+</html>

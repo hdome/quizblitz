@@ -1,0 +1,25 @@
+{
+  "title": "Quick Test Flight",
+  "description": "Three short questions for checking that phones can connect. Each one builds several parts.",
+  "questions": [
+    {
+      "type": "truefalse",
+      "text": "The Sun is a star.",
+      "answer": true,
+      "time": 10
+    },
+    {
+      "type": "choice",
+      "text": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "answer": 1,
+      "time": 10
+    },
+    {
+      "type": "text",
+      "text": "What is the name of our galaxy? (two words)",
+      "accept": ["milky way", "the milky way"],
+      "time": 20
+    }
+  ]
+}
